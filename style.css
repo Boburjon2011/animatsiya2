@@ -1,0 +1,121 @@
+ .box {
+     position: relative;
+     display: inline-block;
+     padding-bottom: 5px;
+     width: 280px;
+     height: 380px;
+     border: 2px solid black;
+     overflow: hidden;
+     margin-left: 500px;
+     margin-top: 90px;
+
+ }
+
+ .box::after {
+     content: "";
+     position: absolute;
+     left: 0;
+     top: 0;
+     height: 3px;
+     width: 0;
+     background: #3d07ff;
+     transition: all 0.3s ease;
+ }
+
+ .box:hover::after {
+     width: 100%;
+ }
+
+
+ .box:hover{
+ .box4 {
+     background-color: pink;
+     filter: blur(30px);
+     border-radius: 50%;
+     margin-top: 30px;
+     width: 270px;
+     height: 270px;
+     margin-left: 10px;
+    transition: all 0.1s ease;
+    
+ }
+ }
+
+ .box2 {
+     position: relative;
+     display: inline-block;
+     padding-bottom: 5px;
+     width: 280px;
+     height: 380px;
+     border: 2px solid black;
+     overflow: hidden;
+ }
+
+ .box2:hover{
+    .box5{
+     background-color: pink;
+     filter: blur(30px);
+     border-radius: 50%;
+     margin-top: 30px;
+     width: 270px;
+     height: 270px;
+     margin-left: 10px;
+    transition: all 0.1s ease;
+     }
+ }
+
+ .box2::after {
+     content: "";
+     position: absolute;
+     left: 0;
+     top: 0;
+     height: 3px;
+     width: 0;
+     background: #01f70d;
+     transition: all 0.3s ease;
+ }
+
+ .box2:hover::after {
+     width: 100%;
+ }
+
+ .box3 {
+     position: relative;
+     display: inline-block;
+     padding-bottom: 5px;
+     width: 280px;
+     height: 380px;
+     border: 2px solid black;
+     overflow: hidden;
+ }
+
+ .box3::after {
+     content: "";
+     position: absolute;
+     left: 0;
+     top: 0;
+     height: 3px;
+     width: 0;
+     background: #fbff01;
+     transition: all 0.3s ease;
+ }
+
+ .box3:hover::after {
+     width: 100%;
+ }
+
+
+.box3:hover{
+    .box6{
+          background-color: pink;
+     filter: blur(30px);
+     border-radius: 50%;
+     margin-top: 30px;
+     width: 270px;
+     height: 270px;
+     margin-left: 10px;
+    transition: all 0.1s ease;
+    }
+}
+ 
+
